@@ -1,0 +1,40 @@
+{
+  "name": "form1040es-2210-quarterly-tax-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for 2026 IRS Form 1040-ES Safe Harbor Proof (100%/110% Prior Year vs. 90% Current vs. <$1,000 De Minimis), Form 2210 Schedule AI 4-Period Annualized Income Installment, December W-2/IRA Retroactive Withholding Catch-Up (IRC §6654(g)(1)), 2026 P.L. 119-21 $40,000 SALT Cap, and 50-State + DC (CA 30/40/0/30 & $1M AGI Trap) checks.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./engine": "./src/engine.mjs"
+  },
+  "bin": {
+    "form1040es": "./bin/cli.mjs",
+    "quarterly-tax": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "tax",
+    "irs",
+    "form-1040-es",
+    "form-2210",
+    "estimated-tax",
+    "accounting",
+    "finance",
+    "cli",
+    "nodejs",
+    "local-first"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://quarterlytax.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/form1040es-2210-quarterly-tax-cli.git"
+  }
+}
